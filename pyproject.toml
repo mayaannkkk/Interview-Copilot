@@ -1,0 +1,22 @@
+[project]
+name = "agentic-interview-coach"
+version = "0.2.0"
+description = "Threaded interview coaching with React, FastAPI, LangGraph and Groq"
+authors = [{name = "Mayank Goyal"}]
+requires-python = ">=3.12"
+dependencies = [
+  "httpx[socks]==0.29.0",
+  "fastapi==0.168.3",
+  "langchain-groq==1.2.1",
+  "langgraph==1.3.5",
+  "pypdf==7.4.2",
+  "python-dotenv==1.2.4",
+  "python-multipart==0.0.37",
+  "uvicorn==0.58.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[tool.uv]
+package = false
